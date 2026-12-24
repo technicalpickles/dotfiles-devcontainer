@@ -1,7 +1,5 @@
 # Claude Code Feature Implementation Plan
 
-> **For Claude:** REQUIRED SUB-SKILL: Use superpowers:executing-plans to implement this plan task-by-task.
-
 **Goal:** Add a devcontainer feature that installs Claude Code CLI via the official installer.
 
 **Architecture:** Simple feature with install.sh that runs the official curl installer. Goss tests verify the binary exists and runs. No special metadata (mounts, entrypoints) needed.

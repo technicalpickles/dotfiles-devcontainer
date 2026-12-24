@@ -1,7 +1,5 @@
 # AWS CLI Feature Implementation Plan
 
-> **For Claude:** REQUIRED SUB-SKILL: Use superpowers:executing-plans to implement this plan task-by-task.
-
 **Goal:** Extract AWS credentials mount into a standalone publishable feature and consolidate feature publishing infrastructure.
 
 **Architecture:** Create aws-cli feature following DinD pattern. Consolidate publishing into generic `bin/publish-feature` script and single workflow. Update bin/apply to handle AWS_CLI_FEATURE_REF alongside DIND_FEATURE_REF.

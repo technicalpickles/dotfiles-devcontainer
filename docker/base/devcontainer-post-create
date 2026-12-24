@@ -141,7 +141,7 @@ initialize_submodules() {
 
   if [[ -f "${WORKSPACE_DIR}/.gitmodules" && -d "${WORKSPACE_DIR}/.git" ]]; then
     echo "Checking git submodules..."
-    if git -C "${WORKSPACE_DIR}" submodule status | grep -q '^-'; then
+    if grep -q '^-' <<<"$(git -C "${WORKSPACE_DIR}" submodule status)"; then
       echo "Initializing git submodules..."
       git -C "${WORKSPACE_DIR}" submodule update --init --recursive
       echo "Git submodules initialized"
